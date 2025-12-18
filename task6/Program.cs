@@ -1,0 +1,15 @@
+﻿Math math = new Math();
+double value1 = math.Abs(10.0);
+float value2 = math.Abs(-6);
+int value3 = math.Abs(5);
+double pow = math.Pow(4, 3);
+double sqrt = math.Sqrt(25);
+int max = math.Max(10, 5);
+int min = math.Min(10, 5);
+System.Console.WriteLine(value1);
+System.Console.WriteLine(value2);
+System.Console.WriteLine(value3);
+System.Console.WriteLine("Pow: " + pow);
+System.Console.WriteLine("Sqrt: " + sqrt);
+System.Console.WriteLine("Max: " + max);
+System.Console.WriteLine("Min: " + min);

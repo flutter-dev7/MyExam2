@@ -1,0 +1,1 @@
+# Constructor in specialniy method act ki return type nadorad va nomash boyad nomi Class boshad. Dar 1 Class mo metavonem chandto Constructor cozem va dar ayni Object sozkhtan dar daruni Example("Ismoil", 15) parametorhoyashro faryod kunem.

@@ -1,0 +1,1 @@
+# -OOP - in Object Oriented Programing baroi Class Object cokhtan istifoda mebaran.

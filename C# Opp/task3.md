@@ -1,0 +1,1 @@
+# Fields in rangi varieble hast yo atribute va Properties in shabloni act ki bo istifodai vay mo metavonem atributamonro {get; set;} kunem yaine ham meknonemash va ham malumotro mebarorem

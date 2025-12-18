@@ -1,0 +1,1 @@
+# Encapsulation in yake az shokhahoi OOP hast ki baroi bezopacnost kadani atributeho yo Methodho istifoda meshavad yane codi moro khelo bezopacniy mekunad ki digarho codi moro istifoda burda natavonan

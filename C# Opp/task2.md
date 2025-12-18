@@ -1,0 +1,1 @@
+# Class in naqsha ast. Va az Object farqiatash in act ki bo Class mo naqsha mecozem va bo Object namunai naqsharo. Yane mo metavonem az Class chanto Object sozem 
